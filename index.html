@@ -1,0 +1,271 @@
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Relationship Commandments</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+            margin: 0;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+        
+        h1 {
+            text-align: center;
+            padding: 20px;
+            background-color: #333;
+            color: white;
+            margin: 0;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        
+        th, td {
+            padding: 15px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+        
+        tr:hover {
+            background-color: #f5f5f5;
+        }
+        
+        .clickable {
+            cursor: pointer;
+            transition: all 0.3s ease;
+            padding: 10px;
+            border-radius: 5px;
+        }
+        
+        .clickable:hover {
+            background-color: #e0e0e0;
+        }
+        
+        .image-container {
+            display: none;
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            z-index: 1000;
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.5);
+        }
+        
+        .overlay {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0,0,0,0.7);
+            z-index: 999;
+        }
+        
+        img {
+            max-width: 400px;
+            max-height: 300px;
+            border-radius: 5px;
+        }
+        
+        .close-btn {
+            position: absolute;
+            top: 10px;
+            right: 15px;
+            cursor: pointer;
+            font-size: 24px;
+            color: #666;
+        }
+        
+        @keyframes colorChange {
+            0% { color: red; }
+            25% { color: blue; }
+            50% { color: green; }
+            75% { color: purple; }
+            100% { color: orange; }
+        }
+        
+        .color-changing {
+            animation: colorChange 2s infinite;
+        }
+        
+        @keyframes glow {
+            0% { box-shadow: 0 0 5px currentColor; }
+            50% { box-shadow: 0 0 20px currentColor; }
+            100% { box-shadow: 0 0 5px currentColor; }
+        }
+        
+        .glowing {
+            animation: glow 2s infinite;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Relationship Commandments</h1>
+        <table>
+            <tr>
+                <td><span class="clickable" data-text="1. Ayoko na magpakasal sa isa lang." data-image="monogamy.jpg">1. Ayoko na magpakasal sa isa lang.</span></td>
+            </tr>
+            <tr>
+                <td><span class="clickable" data-text="2. Hindi makamove on kayna ex kasi ang gusto nina third party iwan si ex focus mga bagong darating." data-image="moveon.jpg">2. Hindi makamove on kayna ex kasi ang gusto nina third party iwan si ex focus mga bagong darating.</span></td>
+            </tr>
+            <tr>
+                <td><span class="clickable" data-text="3. Sunugin natin ang close relationship ayaw nina third party yan kasi si ex selosa red flag at green flag polygamy kasi hindi selosa." data-image="relationship.jpg">3. Sunugin natin ang close relationship ayaw nina third party yan kasi si ex selosa red flag at green flag polygamy kasi hindi selosa.</span></td>
+            </tr>
+            <tr>
+                <td><span class="clickable" data-text="4. Kung ayaw nina ex monogamy at ex bigamy yung 1 is to 1 move on iwan si ex may iba pa naman dyan." data-image="movingon.jpg">4. Kung ayaw nina ex monogamy at ex bigamy yung 1 is to 1 move on iwan si ex may iba pa naman dyan.</span></td>
+            </tr>
+            <tr>
+                <td><span class="clickable" data-text="5. Move on sa age 30 100 para 70-100 centillion maraming egg cells na mga karelasyon" data-image="age.jpg">5. Move on sa age 30 100 para 70-100 centillion maraming egg cells na mga karelasyon</span></td>
+            </tr>
+            <tr>
+                <td><span class="clickable" data-text="6. Kung babalik si ex 1 is to 1 para sa ex monogamy at ex bigamy wag na balikan kasi may third party na yan." data-image="back.jpg">6. Kung babalik si ex 1 is to 1 para sa ex monogamy at ex bigamy wag na balikan kasi may third party na yan.</span></td>
+            </tr>
+            <tr>
+                <td><span class="clickable" data-text="7. Mangabit ka sa mga concubinage basta single safe pero kapag taken kasi selosa red flag hindi kita mahal ex mahal ko si polygamy." data-image="concubinage.jpg">7. Mangabit ka sa mga concubinage basta single safe pero kapag taken kasi selosa red flag hindi kita mahal ex mahal ko si polygamy.</span></td>
+            </tr>
+            <tr>
+                <td><span class="clickable" data-text="8. Marami akong nanay i respect that." data-image="respect.jpg">8. Marami akong nanay i respect that.</span></td>
+            </tr>
+            <tr>
+                <td><span class="clickable" data-text="9. Kung mahal ka ni nanay ex hindi ka nya bubuntisin sa iba pero kapag nabuntis si ex nanay sa iba at yung egg cell naging ex cell nina third party hindi kita mahal nanay ex kasi once nagloko yung ex anak naman at si third party tatay ang anak nya ako ex tatay sa bucketlist gawing ex nanay si third party kung sya may ex na ex na tayo break na tayo konting ex gusto ko maraming jowa 50/50 edi maraming jowa gusto ko. mapapatawad ko sila maraming consent basta walang iwanan. wag ipagkalat gusto ko green flag hindi ako binubully pero kapag pinagkalat na ex na kami red flag at kung napaaway pako kayna third party ang sagot ko hindi kita mahal!!!!" data-image="family.jpg">9. Kung mahal ka ni nanay ex hindi ka nya bubuntisin sa iba pero kapag nabuntis si ex nanay sa iba at yung egg cell naging ex cell nina third party hindi kita mahal nanay ex kasi once nagloko yung ex anak naman at si third party tatay ang anak nya ako ex tatay sa bucketlist gawing ex nanay si third party kung sya may ex na ex na tayo break na tayo konting ex gusto ko maraming jowa 50/50 edi maraming jowa gusto ko. mapapatawad ko sila maraming consent basta walang iwanan. wag ipagkalat gusto ko green flag hindi ako binubully pero kapag pinagkalat na ex na kami red flag at kung napaaway pako kayna third party ang sagot ko hindi kita mahal!!!!</span></td>
+            </tr>
+            <tr>
+                <td><span class="clickable" data-text="10. Mambabae ka naman habambuhay ang goal ng moving on hanap lang ng iba ang gusto nina third party wag puso bigay mahalin mo utak mo timbang mas better iwan si ex puso hanap iba target natin hindi kagandahan ang gusto ko hanapin sa mga gusto kong maging mga kasosyo, mga karelasyon is utak at puso ng mga babae sa tabing ilog. matuto kayong magcommit lahat imbitado sa party. gusto ko kayong magstay sa lahat ng boundaries once may nabalitaan akong sementeryo ba kayo ng naiwan sa ere kasi nashoot yung bola ng ibang boundaries kasi may third party bahala ka na sa buhay mo! problema mo nayun sino babalikan mo ako ba o sya. kapag may third party nasalo sa issue. bahala ka na. pinagbigyan na kita wag ka immature. magstay ka ba sa lahat ng party o hindi. kapag nalaman kong hindi ka nagstay sa party at pinagkalat at kinasal pa kayo nina third party ex hayop ka. aalis ako dun non-monogamous ako ha. kung gagawin mo akong tanga sa kasal. putangina mo kung adultery kayo concubinage na kami masarap yung maraming minamahal sa totoo lang. 1 is to 1 reject kaagad aalaman ko pa talaga kung nakamove on ka ng mabilis o hindi. ang ayaw ko sa isang babae kapag ako nainlove sayo ikaw aayaw. ang tanga siya nakipagbreak hindi na kita babalikan. kung babalik ka pa ang love letters na pinaghirapan ko sana hindi nalang ako nanligaw sana ikaw nalang. sana kita naging first love. sana nambabae nalang ako habambuhay at sana alamin mo naman na may nararamdaman din akong sakit sa love. kung goal mo pala ex monogamy at ex bigamy nanamin putangina mo hindi kita mahal sana ilang beses ako nasa polygamy. kaya idol ko sina solomon maraming kabit atlis 50/50 walang iba kapag kasal ayoko na!!!!! kaya pala divorce, annulment break 3 exes loko ka pala e. magstay ka para hindi mag-away ang sagot ko hindi kita mahal kasi mahal ko na si polygamy!!!! putangina nya! kung hindi mo mahal anak natin kasalanan mo kung gusto mo i-abort kapag nalaman ito ni ka-third party mo masasaktan siya sana iniwan ka nila sa ere. ako lalayo nako sayo. move on tanggap break your loss!!!! hindi ka nila mahal edi mahal ko sila mahal ko silang polygamy lahat imbitado sa party!!!!!" data-image="final.jpg">10. Mambabae ka naman habambuhay ang goal ng moving on hanap lang ng iba ang gusto nina third party wag puso bigay mahalin mo utak mo timbang mas better iwan si ex puso hanap iba target natin hindi kagandahan ang gusto ko hanapin sa mga gusto kong maging mga kasosyo, mga karelasyon is utak at puso ng mga babae sa tabing ilog. matuto kayong magcommit lahat imbitado sa party. gusto ko kayong magstay sa lahat ng boundaries once may nabalitaan akong sementeryo ba kayo ng naiwan sa ere kasi nashoot yung bola ng ibang boundaries kasi may third party bahala ka na sa buhay mo! problema mo nayun sino babalikan mo ako ba o sya. kapag may third party nasalo sa issue. bahala ka na. pinagbigyan na kita wag ka immature. magstay ka ba sa lahat ng party o hindi. kapag nalaman kong hindi ka nagstay sa party at pinagkalat at kinasal pa kayo nina third party ex hayop ka. aalis ako dun non-monogamous ako ha. kung gagawin mo akong tanga sa kasal. putangina mo kung adultery kayo concubinage na kami masarap yung maraming minamahal sa totoo lang. 1 is to 1 reject kaagad aalaman ko pa talaga kung nakamove on ka ng mabilis o hindi. ang ayaw ko sa isang babae kapag ako nainlove sayo ikaw aayaw. ang tanga siya nakipagbreak hindi na kita babalikan. kung babalik ka pa ang love letters na pinaghirapan ko sana hindi nalang ako nanligaw sana ikaw nalang. sana kita naging first love. sana nambabae nalang ako habambuhay at sana alamin mo naman na may nararamdaman din akong sakit sa love. kung goal mo pala ex monogamy at ex bigamy nanamin putangina mo hindi kita mahal sana ilang beses ako nasa polygamy. kaya idol ko sina solomon maraming kabit atlis 50/50 walang iba kapag kasal ayoko na!!!!! kaya pala divorce, annulment break 3 exes loko ka pala e. magstay ka para hindi mag-away ang sagot ko hindi kita mahal kasi mahal ko na si polygamy!!!! putangina nya! kung hindi mo mahal anak natin kasalanan mo kung gusto mo i-abort kapag nalaman ito ni ka-third party mo masasaktan siya sana iniwan ka nila sa ere. ako lalayo nako sayo. move on tanggap break your loss!!!! hindi ka nila mahal edi mahal ko sila mahal ko silang polygamy lahat imbitado sa party!!!!!</span></td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="overlay"></div>
+    <div class="image-container">
+        <span class="close-btn">&times;</span>
+        <img id="displayedImage" src="" alt="">
+        <p id="displayText" class="color-changing glowing"></p>
+    </div>
+
+    <script>
+        // Get all clickable elements
+        const clickables = document.querySelectorAll('.clickable');
+        const overlay = document.querySelector('.overlay');
+        const imageContainer = document.querySelector('.image-container');
+        const displayedImage = document.getElementById('displayedImage');
+        const displayText = document.getElementById('displayText');
+        const closeBtn = document.querySelector('.close-btn');
+        
+        // Add click event listeners to all clickable elements
+        clickables.forEach(clickable => {
+            clickable.addEventListener('click', function() {
+                const text = this.getAttribute('data-text');
+                const image = this.getAttribute('data-image');
+                
+                // Set image source
+                displayedImage.src = image;
+                
+                // Set text
+                displayText.textContent = text;
+                
+                // Show overlay and container
+                overlay.style.display = 'block';
+                imageContainer.style.display = 'block';
+                
+                // Start speaking the text
+                speakText(text);
+                
+                // Apply effects
+                applyEffects();
+            });
+        });
+        
+        // Close button functionality
+        closeBtn.addEventListener('click', function() {
+            overlay.style.display = 'none';
+            imageContainer.style.display = 'none';
+            stopSpeaking();
+        });
+        
+        overlay.addEventListener('click', function() {
+            overlay.style.display = 'none';
+            imageContainer.style.display = 'none';
+            stopSpeaking();
+        });
+        
+        // Function to apply visual effects
+        function applyEffects() {
+            // Reset previous effects
+            displayText.classList.remove('color-changing', 'glowing');
+            
+            // Reapply classes to restart animations
+            setTimeout(() => {
+                displayText.classList.add('color-changing', 'glowing');
+            }, 10);
+            
+            // Apply hue/saturation effect to image
+            let hue = 0;
+            const interval = setInterval(() => {
+                hue = (hue + 2) % 360;
+                displayedImage.style.filter = `hue-rotate(${hue}deg)`;
+            }, 200);
+            
+            // Stop effects when closed
+            const stopEffects = () => {
+                clearInterval(interval);
+                displayedImage.style.filter = '';
+            };
+            
+            // Store reference to stop function
+            imageContainer.stopEffects = stopEffects;
+        }
+        
+        // Speech synthesis functions
+        let utterance;
+        
+        function speakText(text) {
+            if ('speechSynthesis' in window) {
+                // Cancel any ongoing speech
+                stopSpeaking();
+                
+                // Create new utterance
+                utterance = new SpeechSynthesisUtterance(text);
+                
+                // Configure voice settings
+                utterance.rate = 0.8;
+                utterance.pitch = 1.0;
+                utterance.volume = 1.0;
+                
+                // Speak the text
+                speechSynthesis.speak(utterance);
+            }
+        }
+        
+        function stopSpeaking() {
+            if (utterance && 'speechSynthesis' in window) {
+                speechSynthesis.cancel();
+            }
+        }
+        
+        // Clean up when closing
+        closeBtn.addEventListener('click', function() {
+            if (imageContainer.stopEffects) {
+                imageContainer.stopEffects();
+            }
+        });
+    </script>
+</body>
+</html>
